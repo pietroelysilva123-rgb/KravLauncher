@@ -36,6 +36,7 @@ public class MainActivity extends Activity {
         aba(abas, "Início", v -> inicio());
         aba(abas, "Mods", v -> mods());
         aba(abas, "Ajuda", v -> ajuda());
+        aba(abas, "Social", v -> social());
         raiz.addView(abas);
 
         setContentView(raiz);
@@ -48,4 +49,5 @@ public class MainActivity extends Activity {
         bt.setOnClickListener(acao);
         bt.setBackgroundColor(AZUL);
         bt.setTextColor(Color.WHITE);
-        barra.addView(bt, new LinearLayout.LayoutParams(0,
+        barra.addView(bt, new LinearLayout.LayoutParams(0, -2, 1));
+    }
