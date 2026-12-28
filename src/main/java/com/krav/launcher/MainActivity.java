@@ -51,3 +51,5 @@ public class MainActivity extends Activity {
         bt.setTextColor(Color.WHITE);
         barra.addView(bt, new LinearLayout.LayoutParams(0, -2, 1));
     }
+
+    void titulo(String texto) {
